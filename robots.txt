@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /#/rfq
+
+Sitemap: https://slatscartoon4o.github.io/northarc-b2b-demo/sitemap.xml
